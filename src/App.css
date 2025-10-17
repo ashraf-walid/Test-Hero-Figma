@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* src/App.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f5f6;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+  }
+  
+  /* Main layout container */
+  .layout {
+    width: 1440px;
+    height: 889px;
+    background-color: #f4f5f6;
+    margin: 0 auto;
+    opacity: 1;
+    transform: rotate(0deg);
+    position: relative;
+    overflow: hidden;
+    /* border: 1px solid #ccc; */
+  }
+  
